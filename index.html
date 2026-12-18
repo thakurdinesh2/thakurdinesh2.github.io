@@ -3,35 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dinesh Thakur | Full Stack Developer</title>
+  <title>Dinesh Thakur | Senior Backend Engineer &amp; Cloud-Native Architect</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
-    body { color: #333; line-height: 1.6; scroll-behavior: smooth; }
-    nav { background: #111827; color: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; }
-    nav a { color: #fff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    body { color: #1e293b; background: #f8fafc; line-height: 1.6; scroll-behavior: smooth; }
+    nav { background: #0f172a; color: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+    nav strong { font-size: 1.15rem; letter-spacing: 0.5px; }
+    nav a { color: #cbd5e1; text-decoration: none; margin-left: 1.5rem; font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
     nav a:hover { color: #38bdf8; }
-    header { background: linear-gradient(135deg, #1e293b, #0f172a); color: #fff; text-align: center; padding: 5rem 1rem; }
-    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-    header p { font-size: 1.2rem; color: #94a3b8; margin-bottom: 1.5rem; }
-    .btn { display: inline-block; background: #0284c7; color: #fff; padding: 0.75rem 1.5rem; border-radius: 5px; text-decoration: none; font-weight: bold; }
-    section { padding: 4rem 10%; max-width: 1100px; margin: auto; }
-    h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; color: #0f172a; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-    .card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.5rem; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
-    .skill-bar { margin-bottom: 1rem; }
-    .bar-bg { background: #e2e8f0; border-radius: 5px; height: 10px; overflow: hidden; margin-top: 0.3rem; }
-    .bar-fill { background: #0284c7; height: 100%; }
-    footer { background: #111827; color: #94a3b8; text-align: center; padding: 1.5rem; margin-top: 2rem; }
-    .profile-pic {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 4px solid #38bdf8;
-  margin-bottom: 1rem;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-}
-
+    header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; text-align: center; padding: 4.5rem 1.5rem; }
+    .profile-pic { width: 155px; height: 155px; border-radius: 50%; object-fit: cover; border: 4px solid #38bdf8; margin-bottom: 1.2rem; box-shadow: 0 6px 18px rgba(0,0,0,0.4); }
+    header h1 { font-size: 2.5rem; margin-bottom: 0.4rem; }
+    header .subtitle { font-size: 1.15rem; color: #94a3b8; max-width: 750px; margin: 0 auto 1rem; }
+    .badge { display: inline-block; background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid #38bdf8; padding: 0.35rem 0.9rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1.5rem; }
+    .cta-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-block; background: #0284c7; color: #fff; padding: 0.75rem 1.6rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
+    .btn:hover { background: #0369a1; }
+    .btn-outline { background: transparent; border: 1px solid #64748b; color: #f8fafc; }
+    .btn-outline:hover { border-color: #38bdf8; color: #38bdf8; background: transparent; }
+    section { padding: 4rem 8%; max-width: 1140px; margin: auto; }
+    h2 { font-size: 1.9rem; margin-bottom: 2rem; text-align: center; color: #0f172a; position: relative; }
+    h2::after { content: ''; display: block; width: 50px; height: 3px; background: #0284c7; margin: 0.6rem auto 0; border-radius: 2px; }
+    .about-box { background: #fff; padding: 2rem; border-radius: 10px; border: 1px solid #e2e8f0; box-shadow: 0 2px 8px rgba(0,0,0,0.04); text-align: center; max-width: 880px; margin: auto; }
+    .about-box p { margin-bottom: 1rem; color: #334155; }
+    .highlights { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e2e8f0; }
+    .highlights div strong { display: block; font-size: 1.4rem; color: #0284c7; }
+    .highlights div span { font-size: 0.85rem; color: #64748b; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.6rem; box-shadow: 0 2px 8px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between; }
+    .card h3 { color: #0f172a; margin-bottom: 0.6rem; font-size: 1.2rem; }
+    .card p { color: #475569; font-size: 0.95rem; margin-bottom: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; }
+    .tag { background: #f1f5f9; color: #0f172a; font-size: 0.78rem; padding: 0.25rem 0.6rem; border-radius: 4px; font-weight: 500; }
+    .timeline { display: flex; flex-direction: column; gap: 1.25rem; }
+    .exp-item { background: #fff; border-left: 4px solid #0284c7; padding: 1.4rem 1.6rem; border-radius: 0 8px 8px 0; border-top: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+    .exp-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.4rem; }
+    .exp-header h3 { font-size: 1.1rem; color: #0f172a; }
+    .exp-date { font-size: 0.85rem; font-weight: 600; color: #0284c7; }
+    .exp-company { font-size: 0.92rem; font-weight: 600; color: #475569; margin-bottom: 0.6rem; }
+    .exp-item ul { margin-left: 1.2rem; color: #334155; font-size: 0.93rem; }
+    .exp-item li { margin-bottom: 0.35rem; }
+    .skill-group { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.4rem; }
+    .skill-group h3 { font-size: 1.05rem; color: #0284c7; margin-bottom: 0.8rem; }
+    .contact-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 2.2rem; max-width: 650px; margin: auto; text-align: center; }
+    .contact-links { display: flex; flex-direction: column; gap: 0.8rem; margin-top: 1.2rem; font-size: 1rem; }
+    .contact-links a { color: #0284c7; text-decoration: none; font-weight: 600; }
+    .contact-links a:hover { text-decoration: underline; }
+    footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 1.8rem; margin-top: 3rem; font-size: 0.9rem; }
+    @media (max-width: 640px) {
+      nav { flex-direction: column; gap: 0.6rem; }
+      nav a { margin: 0 0.6rem; }
+      header h1 { font-size: 2rem; }
+    }
   </style>
 </head>
 <body>
@@ -41,60 +64,101 @@
     <div>
       <a href="#about">About</a>
       <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
 
   <header>
-     <img src="Confident Corporate Headshot.png" alt="Dinesh Thakur" class="profile-pic" />
+    <img src="Confident Corporate Headshot.png" alt="Dinesh Thakur" class="profile-pic" />
     <h1>I'm Dinesh Thakur</h1>
-    <p>Full Stack Web Developer</p>
-    <a href="#contact" class="btn">Hire Me Now</a>
+    <p class="subtitle">Senior Backend Engineer | Cloud-Native &amp; Microservices Architect | Node.js, PHP &amp; AWS</p>
+    <div class="badge">Anthropic Certified: Claude Certified Developer (CCDV-F) &bull; Available Immediately</div>
+    <div class="cta-group">
+      <a href="#contact" class="btn">Hire Me Now</a>
+      <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn Profile</a>
+    </div>
   </header>
 
   <section id="about">
     <h2>About Me</h2>
-    <p style="text-align: center; max-width: 700px; margin: auto;">
-      Welcome to my portfolio! I build scalable backend systems, microservices, and clean web applications using Node.js, PHP/Laravel, MySQL, and modern web technologies.
-    </p>
-  </section>
-
-  <section id="work">
-    <h2>My Work</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Microservice API Platform</h3>
-        <p>Scalable Node.js and MySQL microservices architecture with Docker containerization and Redis caching.</p>
-      </div>
-      <div class="card">
-        <h3>E-Commerce Web Application</h3>
-        <p>Full-stack storefront and order processing pipeline built with PHP/Laravel and relational database optimization.</p>
-      </div>
-      <div class="card">
-        <h3>Custom Web Solutions</h3>
-        <p>Responsive business websites and RESTful API integrations tailored for performance and reliability.</p>
+    <div class="about-box">
+      <p>
+        I am a Senior Software Developer and Cloud-Native Backend Architect with <strong>11+ years of experience</strong> designing, containerizing, and scaling distributed microservices and event-driven applications on AWS Cloud using <strong>Node.js, PHP (Laravel, CakePHP, CodeIgniter), Docker, and Kubernetes</strong>.
+      </p>
+      <p>
+        As a <strong>Claude Certified Developer (CCDV-F)</strong>, I integrate AI-driven engineering workflows—leveraging AI coding agents, prompt engineering, LLMs, OpenAI APIs, and Model Context Protocol (MCP)—alongside Test-Driven Development (TDD) and automated CI/CD pipelines.
+      </p>
+      <div class="highlights">
+        <div><strong>11+ Years</strong><span>Backend &amp; Cloud Experience</span></div>
+        <div><strong>50+ Platforms</strong><span>Delivered Across Domains</span></div>
+        <div><strong>CCDV-F</strong><span>Anthropic Certified Developer</span></div>
+        <div><strong>Remote / Global</strong><span>Kharar, Punjab, India</span></div>
       </div>
     </div>
   </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skill-bar"><strong>Node.js &amp; Express</strong><div class="bar-bg"><div class="bar-fill" style="width: 92%;"></div></div></div>
-    <div class="skill-bar"><strong>PHP &amp; Laravel</strong><div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div></div>
-    <div class="skill-bar"><strong>MySQL &amp; MongoDB</strong><div class="bar-bg"><div class="bar-fill" style="width: 94%;"></div></div></div>
-    <div class="skill-bar"><strong>Docker &amp; Microservices</strong><div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div></div>
+  <section id="work">
+    <h2>Featured Architecture &amp; Work</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Dictera Suite — Enterprise EdTech / LMS</h3>
+          <p>Architected containerized and serverless backend microservices powering core LMS modules (Course Builder, Course Map, and Course Generator) at Hurix Systems.</p>
+        </div>
+        <div class="tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">PHP</span>
+          <span class="tag">AWS ECS &amp; Lambda</span>
+          <span class="tag">Docker</span>
+          <span class="tag">MySQL &amp; MongoDB</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Event-Driven Messaging &amp; ETL Pipelines</h3>
+          <p>Designed decoupled asynchronous course generation and content delivery workflows with explicit acknowledgment, retry/DLQ handling, and S3-backed reporting pipelines.</p>
+        </div>
+        <div class="tags">
+          <span class="tag">AWS SQS / SNS</span>
+          <span class="tag">API Gateway</span>
+          <span class="tag">S3 Data Lake</span>
+          <span class="tag">Query Optimization</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Multi-Tenant Marketplace &amp; MarTech APIs</h3>
+          <p>Built high-traffic REST APIs, modular backend systems, and automated CI/CD + TDD workflows for UK marketing tech products and international marketplace platforms.</p>
+        </div>
+        <div class="tags">
+          <span class="tag">Laravel</span>
+          <span class="tag">CodeIgniter</span>
+          <span class="tag">RESTful APIs</span>
+          <span class="tag">TDD &amp; CI/CD</span>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section id="contact" style="text-align: center;">
-    <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
-    <p>GitHub: <a href="https://github.com" target="_blank">https://github.com</a></p>
-  </section>
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <div class="timeline">
+      <div class="exp-item">
+        <div class="exp-header">
+          <h3>Senior Software Developer</h3>
+          <span class="exp-date">Sep 2021 – Nov 2026</span>
+        </div>
+        <div class="exp-company">Hurix Systems Pvt Ltd &bull; Project: Dictera Suite</div>
+        <ul>
+          <li>Architected and scaled containerized and serverless microservices (Node.js, PHP, Docker, AWS ECS &amp; Lambda) for core LMS modules.</li>
+          <li>Engineered decoupled event-driven pipelines using AWS SQS, SNS, and API Gateway with retry/DLQ reliability.</li>
+          <li>Enforced Test-Driven Development (TDD), CI/CD build automation, composite indexing, and peer mentoring across distributed Agile teams.</li>
+        </ul>
+      </div>
 
-  <footer>
-    Copyright &copy; 2026 Dinesh Thakur
-  </footer>
-
-</body>
-</html>
+      <div class="exp-item">
+        <div class="exp-header">
